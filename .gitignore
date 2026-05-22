@@ -1,0 +1,8 @@
+# Ignorar arquivos de ambiente local
+.env
+.env.local
+.env.*.local
+
+# Ignorar arquivos de cache Python
+__pycache__/
+*.py[cod]
